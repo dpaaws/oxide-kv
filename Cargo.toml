@@ -1,0 +1,11 @@
+[package]
+name = "oxide-kv"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+dashmap = "6"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = "0.3"
